@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    margin-top: 10%;
+}
+
+#fomr {
+    background-color: rgba(165, 42, 42, 0.365);
+    height: 200px;
+    width: 300px;
+    padding: 50px;
+    border-radius: 10px;
+    border: 2px solid blue;
+    box-shadow: 0px 1px 50px 10px
+}
+
+
+#names {
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid blue;
+    box-shadow: 0px 1px 50px 10px;
+    outline: none;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+#username {
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid blue;
+    box-shadow: 0px 1px 50px 10px;
+    outline: none;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#number {
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid blue;
+    box-shadow: 0px 1px 50px 10px;
+    outline: none;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#btn {
+    margin-bottom: 10px;
+    width: 50%;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid blue;
+    box-shadow: 0px 1px 50px 10px
+}
